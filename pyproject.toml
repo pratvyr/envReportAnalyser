@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "env-report-analyser"
+version = "0.1.0"
+description = "LLM-assisted environmental report analyser with an offline mock/rule-based fallback"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Pratyush Kumar" }]
+dependencies = []
+
+[project.scripts]
+env-report-analyser = "env_report_analyser.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
